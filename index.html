@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery | CodeAlpha</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>My Image Gallery</h1>
+        <p>Explore the beauty of the world</p>
+    </header>
+
+    <!-- Category Filter Section -->
+    <section class="filter-section">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="city">City</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <main class="gallery" id="gallery">
+
+        <button type="button" class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Mountain road through a rocky landscape">
+        </button>
+
+        <button type="button" class="gallery-item" data-category="city">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600" alt="City street at night lined with tall buildings">
+        </button>
+
+        <button type="button" class="gallery-item" data-category="animals">
+            <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=600" alt="Red fox standing in a field">
+        </button>
+
+        <button type="button" class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Mountain lake surrounded by forest">
+        </button>
+
+        <button type="button" class="gallery-item" data-category="city">
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=600" alt="Modern office buildings viewed from below">
+        </button>
+
+        <button type="button" class="gallery-item" data-category="animals">
+            <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?w=600" alt="Elephant standing in a forest">
+        </button>
+
+        <button type="button" class="gallery-item" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Sunlight filtering through a green forest">
+        </button>
+
+        <button type="button" class="gallery-item" data-category="city">
+            <img src="https://images.unsplash.com/photo-1494522358652-f30e61a60313?w=600" alt="City skyline viewed from above">
+        </button>
+
+    </main>
+
+    <!-- Lightbox Section -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+
+        <button type="button" class="close-btn" id="closeBtn" aria-label="Close image viewer">&times;</button>
+
+        <button type="button" class="prev-btn" id="prevBtn" aria-label="Previous image">&#10094;</button>
+
+        <img src="" alt="Selected image" id="lightboxImg">
+
+        <button type="button" class="next-btn" id="nextBtn" aria-label="Next image">&#10095;</button>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
