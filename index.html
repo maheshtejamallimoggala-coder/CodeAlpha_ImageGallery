@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisualMoments | Discover Beautiful Images</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Welcome Page -->
+    <section class="welcome-page" id="welcomePage">
+        <div class="welcome-content">
+            <div class="welcome-logo">Visual<span>Moments</span></div>
+            <p class="welcome-tag">CAPTURE THE BEAUTY OF EVERY MOMENT</p>
+            <h1>Discover the World<br>Through Beautiful Images.</h1>
+            <p class="welcome-description">
+                Explore a collection of beautiful photographs.
+                Save your favourites and create your own gallery.
+            </p>
+            <button class="primary-btn" id="exploreBtn">Explore Gallery →</button>
+        </div>
+    </section>
+
+    <!-- Gallery Dashboard -->
+    <main class="dashboard hidden" id="dashboard">
+
+        <header class="navbar">
+            <div class="logo">Visual<span>Moments</span></div>
+
+            <div class="nav-actions">
+                <button class="nav-btn" id="homeBtn">⌂ Home</button>
+                <button class="nav-btn theme-btn" id="themeToggle">☀ Light Mode</button>
+            </div>
+        </header>
+
+        <section class="gallery-header">
+            <p class="eyebrow">YOUR VISUAL JOURNEY STARTS HERE</p>
+            <h1>Discover Gallery</h1>
+            <p>Explore beautiful moments from around the world.</p>
+        </section>
+
+        <!-- Gallery Tools -->
+        <section class="gallery-tools">
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput" placeholder="Search images...">
+            </div>
+
+            <select id="sortSelect" aria-label="Sort images">
+                <option value="default">Default Order</option>
+                <option value="az">Name A–Z</option>
+                <option value="za">Name Z–A</option>
+            </select>
+
+            <button class="upload-btn" id="uploadBtn">＋ Upload Image</button>
+
+            <input
+                type="file"
+                id="imageUpload"
+                accept="image/*"
+                multiple
+                hidden
+            >
+        </section>
+
+        <!-- Category Filters -->
+        <section class="filter-section">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="nature">Nature</button>
+            <button class="filter-btn" data-category="city">City</button>
+            <button class="filter-btn" data-category="animals">Animals</button>
+            <button class="filter-btn" data-category="uploads">Uploads</button>
+            <button class="filter-btn" data-category="favourites">♥ Favourites</button>
+        </section>
+
+        <div class="gallery-status">
+            <span id="imageCount">Loading images...</span>
+            <span id="uploadMessage"></span>
+        </div>
+
+        <!-- Gallery -->
+        <section class="gallery-grid" id="galleryGrid"></section>
+
+        <div class="empty-state hidden" id="emptyState">
+            <div>📷</div>
+            <h2>No images found</h2>
+            <p>Try another search or upload a new image.</p>
+        </div>
+
+        <footer class="footer">
+            <p>© 2026 VisualMoments. Capture every beautiful moment.</p>
+        </footer>
+    </main>
+
+    <!-- Image Details Popup -->
+    <div class="lightbox hidden" id="lightbox">
+        <div class="lightbox-content">
+
+            <button class="close-btn" id="closeBtn" aria-label="Close">×</button>
+
+            <button class="lightbox-nav prev-btn" id="prevBtn" aria-label="Previous image">❮</button>
+
+            <div class="popup-image-container">
+                <img src="" alt="" id="lightboxImg">
+            </div>
+
+            <button class="lightbox-nav next-btn" id="nextBtn" aria-label="Next image">❯</button>
+
+            <div class="image-information">
+                <span class="image-category" id="lightboxCategory"></span>
+                <h2 id="lightboxCaption"></h2>
+                <p id="lightboxDimensions"></p>
+                <p id="lightboxDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
